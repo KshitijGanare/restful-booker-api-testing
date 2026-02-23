@@ -10,6 +10,7 @@ This project contains an end-to-end API testing suite for the Restful Booker API
 ## Features
 - Token generation
 - Create, Get, Update, Delete booking
+- API Chaining (Token & BookingId)
 - Dynamic booking ID handling
 - Environment variables
 - HTML test report
